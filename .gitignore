@@ -1,0 +1,116 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+# Exception: Keep the final trained model
+!best_lama_model.pth
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Data directories (too large for git)
+data/train/
+data/train_damaged/
+data/train_masks/
+data/train_small_masks/
+data/val/
+data/val_damaged/
+data/val_masks/
+data/val_small_masks/
+data/test/
+data/test_damaged/
+data/test_masks/
+
+# Keep data folder structure but ignore images
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+# Exception: Keep result images and documentation images
+!all_modes_comparison.png
+!training_analysis.png
+!model_performance_comparison.png
+!enhancement_comparison.png
+!final_comparison.png
+!lama_deblur_comparison.png
+!single_restoration.png
+!single_test_result.png
+
+# Results directories
+results/
+results_two_stage/
+final_results/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.cache
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Large external projects (if not needed)
+GFPGAN/
+neuro-deblur/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Test outputs
+restored_output.jpg
+my_restored_image.jpg
+enhanced_result.jpg
+enhanced_result_stage1_lama.jpg
+final_deblurred.jpg
+final_deblurred_stage1_lama.jpg
+final_enhanced.jpg
+final_enhanced_stage1_lama.jpg
+result_*.jpg

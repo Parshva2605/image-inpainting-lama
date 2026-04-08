@@ -1,0 +1,135 @@
+================================================================================
+                    PUSH TO GITHUB - STEP BY STEP GUIDE
+================================================================================
+
+Your project is now ready to push to GitHub!
+
+OPTION 1: AUTOMATED PUSH (EASIEST)
+================================================================================
+
+1. Double-click: push_to_github.bat
+
+2. Follow the prompts:
+   - Enter your GitHub username
+   - Enter repository name (e.g., image-inpainting-lama)
+
+3. Done! Your project will be pushed automatically.
+
+
+OPTION 2: MANUAL PUSH
+================================================================================
+
+Step 1: Create GitHub Repository
+---------------------------------
+1. Go to: https://github.com/new
+2. Repository name: image-inpainting-lama
+3. Description: Image restoration and inpainting using U-Net based architecture
+4. Choose Public or Private
+5. DO NOT check "Initialize with README"
+6. Click "Create repository"
+
+Step 2: Open Command Prompt
+---------------------------------
+Press Win+R, type "cmd", press Enter
+Navigate to your project:
+   cd "D:\CVIP FINAL"
+
+Step 3: Initialize Git
+---------------------------------
+   git init
+   git add .
+   git commit -m "Initial commit: Image Inpainting with LaMa Model"
+
+Step 4: Connect to GitHub
+---------------------------------
+Replace YOUR_USERNAME with your actual GitHub username:
+
+   git remote add origin https://github.com/YOUR_USERNAME/image-inpainting-lama.git
+   git branch -M main
+   git push -u origin main
+
+Step 5: Enter Credentials
+---------------------------------
+When prompted:
+- Username: your GitHub username
+- Password: use Personal Access Token (not your password!)
+
+To create token:
+1. Go to: https://github.com/settings/tokens
+2. Click "Generate new token (classic)"
+3. Select "repo" scope
+4. Copy the token and use it as password
+
+
+WHAT WILL BE UPLOADED?
+================================================================================
+
+✓ INCLUDED (will be pushed to GitHub):
+   - All Python scripts (.py files)
+   - README.md and documentation files
+   - requirements.txt
+   - best_lama_model.pth (your trained model - 6.5 MB)
+   - Training analysis images (.png files)
+   - .gitignore file
+
+✗ EXCLUDED (will NOT be pushed):
+   - data/ folders (too large for GitHub)
+   - __pycache__/ folders
+   - Temporary result images
+   - GFPGAN/ and neuro-deblur/ folders
+   - Other checkpoint files
+
+
+VERIFY UPLOAD
+================================================================================
+
+After pushing, check your repository:
+1. Go to: https://github.com/YOUR_USERNAME/image-inpainting-lama
+2. Verify files are there
+3. Check README.md displays correctly
+4. Verify best_lama_model.pth is uploaded (6.5 MB)
+
+
+TROUBLESHOOTING
+================================================================================
+
+Problem: "Authentication failed"
+Solution: Use Personal Access Token instead of password
+         Generate at: https://github.com/settings/tokens
+
+Problem: "Repository not found"
+Solution: Make sure you created the repository on GitHub first
+         Check the repository name matches exactly
+
+Problem: "Large files detected"
+Solution: The .gitignore should handle this. If not:
+         git rm --cached filename
+         Add to .gitignore
+         Commit and push again
+
+Problem: "Git not recognized"
+Solution: Install Git from: https://git-scm.com/downloads
+
+
+FUTURE UPDATES
+================================================================================
+
+To push changes later:
+
+   git add .
+   git commit -m "Description of your changes"
+   git push
+
+
+NEED HELP?
+================================================================================
+
+1. Read GITHUB_SETUP.md for detailed instructions
+2. Read USAGE_GUIDE.md for project usage
+3. Check GitHub documentation: https://docs.github.com
+4. Open an issue on GitHub if you encounter problems
+
+
+================================================================================
+                              GOOD LUCK! 🚀
+================================================================================
